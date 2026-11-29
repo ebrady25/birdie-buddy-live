@@ -1,195 +1,171 @@
 {
  "generated_by": "codex/classic/chill_classic.py",
  "season": 2026,
- "week": 10,
- "stage": "fri",
- "stamp": "2026-11-13T15:46-05:00",
+ "week": 12,
+ "stage": "sun_am",
+ "stamp": "2026-11-29T10:54-05:00",
  "page": "nfl/classic/chill/",
  "players": {
-  "Dak Prescott": {
+  "Joe Burrow": {
    "verdict": "play",
-   "label": "Stack 1: the Dak Prescott stack",
-   "why": "Our sims have the three combining for 75+ DraftKings points 17.7% of the time, the best on the slate. The catch: together they're about 54% owned, so plenty of lineups will look like yours.",
+   "label": "Stack 1: the Joe Burrow stack",
+   "why": "Our sims have the three combining for 75+ DraftKings points 16% of the time, the best on the slate.",
    "section": "stacks"
   },
-  "CeeDee Lamb": {
+  "Ja'Marr Chase": {
    "verdict": "play",
-   "label": "Stack 1: the Dak Prescott stack",
-   "why": "One of Dak Prescott’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 17.7% of the time, the best on the slate. The catch: together they're about 54% owned, so plenty of lineups will look like yours.",
+   "label": "Stack 1: the Joe Burrow stack",
+   "why": "One of Joe Burrow’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 16% of the time, the best on the slate.",
    "section": "stacks"
   },
-  "Ryan Flournoy": {
+  "Mike Gesicki": {
    "verdict": "play",
-   "label": "Stack 1: the Dak Prescott stack",
-   "why": "One of Dak Prescott’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 17.7% of the time, the best on the slate. The catch: together they're about 54% owned, so plenty of lineups will look like yours.",
+   "label": "Stack 1: the Joe Burrow stack",
+   "why": "One of Joe Burrow’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 16% of the time, the best on the slate.",
    "section": "stacks"
   },
-  "Christian McCaffrey": {
+  "Travis Etienne Jr.": {
    "verdict": "play",
    "label": "Run-it-back RB",
-   "why": "The other team’s running back for the Dak Prescott stack, about 25% owned.",
-   "section": "stacks"
-  },
-  "Jordan Love": {
-   "verdict": "play",
-   "label": "Stack 2: the Jordan Love stack",
-   "why": "Our sims have the three combining for 75+ DraftKings points 10.2% of the time. Love should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Christian Watson": {
-   "verdict": "play",
-   "label": "Stack 2: the Jordan Love stack",
-   "why": "One of Jordan Love’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 10.2% of the time. Love should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Matthew Golden": {
-   "verdict": "play",
-   "label": "Stack 2: the Jordan Love stack",
-   "why": "One of Jordan Love’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 10.2% of the time. Love should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Aaron Jones Sr.": {
-   "verdict": "play",
-   "label": "Run-it-back RB",
-   "why": "The other team’s running back for the Jordan Love stack, about 2% owned.",
-   "section": "stacks"
-  },
-  "Justin Jefferson": {
-   "verdict": "play",
-   "label": "Run-it-back, more ceiling",
-   "why": "The higher-ceiling way to run back the Jordan Love stack.",
-   "section": "stacks"
-  },
-  "Bryce Young": {
-   "verdict": "play",
-   "label": "Stack 3: the Bryce Young stack",
-   "why": "Our sims have the three combining for 75+ DraftKings points 5.8% of the time. Young should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Tetairoa McMillan": {
-   "verdict": "play",
-   "label": "Stack 3: the Bryce Young stack",
-   "why": "One of Bryce Young’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 5.8% of the time. Young should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Jalen Coker": {
-   "verdict": "play",
-   "label": "Stack 3: the Bryce Young stack",
-   "why": "One of Bryce Young’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 5.8% of the time. Young should be under 10% owned, which is where winning quarterbacks usually come from.",
-   "section": "stacks"
-  },
-  "Audric Estime": {
-   "verdict": "play",
-   "label": "Run-it-back RB",
-   "why": "The other team’s running back for the Bryce Young stack, about 10% owned.",
+   "why": "The other team’s running back for the Joe Burrow stack, about 4% owned.",
    "section": "stacks"
   },
   "Chris Olave": {
    "verdict": "play",
    "label": "Run-it-back, more ceiling",
-   "why": "The higher-ceiling way to run back the Bryce Young stack.",
+   "why": "The higher-ceiling way to run back the Joe Burrow stack.",
+   "section": "stacks"
+  },
+  "Kirk Cousins": {
+   "verdict": "play",
+   "label": "Stack 2: the Kirk Cousins stack",
+   "why": "Our sims have the three combining for 75+ DraftKings points 8.4% of the time. Cousins should be under 10% owned, which is where winning quarterbacks usually come from.",
+   "section": "stacks"
+  },
+  "Justin Jefferson": {
+   "verdict": "play",
+   "label": "Stack 2: the Kirk Cousins stack",
+   "why": "One of Kirk Cousins’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 8.4% of the time. Cousins should be under 10% owned, which is where winning quarterbacks usually come from.",
+   "section": "stacks"
+  },
+  "T.J. Hockenson": {
+   "verdict": "play",
+   "label": "Stack 2: the Kirk Cousins stack",
+   "why": "One of Kirk Cousins’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 8.4% of the time. Cousins should be under 10% owned, which is where winning quarterbacks usually come from.",
    "section": "stacks"
   },
   "Bijan Robinson": {
    "verdict": "play",
-   "label": "One of two RBs to own",
-   "why": "In our sims' best lineup 19% of the time, at about 15% owned. 20.5 projected, ceiling 33.8.",
-   "section": "rbs"
+   "label": "Run-it-back RB",
+   "why": "The other team’s running back for the Kirk Cousins stack, about 11% owned.",
+   "section": "stacks"
   },
-  "James Cook III": {
+  "C.J. Stroud": {
+   "verdict": "play",
+   "label": "Stack 3: the C.J. Stroud stack",
+   "why": "Our sims have the three combining for 75+ DraftKings points 5.7% of the time.",
+   "section": "stacks"
+  },
+  "Nico Collins": {
+   "verdict": "play",
+   "label": "Stack 3: the C.J. Stroud stack",
+   "why": "One of C.J. Stroud’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 5.7% of the time.",
+   "section": "stacks"
+  },
+  "Xavier Hutchinson": {
+   "verdict": "play",
+   "label": "Stack 3: the C.J. Stroud stack",
+   "why": "One of C.J. Stroud’s two pass-catchers in this stack. Our sims have the three combining for 75+ DraftKings points 5.7% of the time.",
+   "section": "stacks"
+  },
+  "Derrick Henry": {
+   "verdict": "play",
+   "label": "Run-it-back RB",
+   "why": "The other team’s running back for the C.J. Stroud stack, about 7% owned.",
+   "section": "stacks"
+  },
+  "Zay Flowers": {
+   "verdict": "play",
+   "label": "Run-it-back, more ceiling",
+   "why": "The higher-ceiling way to run back the C.J. Stroud stack.",
+   "section": "stacks"
+  },
+  "Cam Skattebo": {
    "verdict": "play",
    "label": "One of two RBs to own",
-   "why": "In our sims' best lineup 17% of the time, about as often as the field plays him (17%). 18.1 projected, ceiling 30.5.",
+   "why": "In our sims' best lineup 15% of the time, about as often as the field plays him (18%). 14.4 projected, ceiling 25.8.",
    "section": "rbs"
   },
-  "Tyler Warren": {
+  "Kyle Pitts Sr.": {
    "verdict": "play",
    "label": "The value play",
-   "why": "11.7 projected for $4,400 (2.66 points per $1,000). In our sims’ best lineup 9% of the time at about 4% owned.",
+   "why": "8.6 projected for $3,800 (2.27 points per $1,000). In our sims’ best lineup 6% of the time at about 6% owned.",
    "section": "value"
   },
-  "Kenneth Walker III": {
-   "verdict": "skip",
-   "label": "One to skip",
-   "why": "About 30% of big-contest lineups will have him, but he is in our sims’ best lineup only 16% of the time. Let the crowd have him.",
-   "section": "fade"
+  "Jakobi Meyers": {
+   "verdict": "ok",
+   "label": "The crowd’s cheap play",
+   "why": "Fine to use, just not unique: about 74% owned.",
+   "section": "value"
   },
-  "Bhayshul Tuten": {
+  "Chris Rodriguez Jr.": {
    "verdict": "popular",
    "label": "Chalk to know",
-   "why": "About 20% of big-contest lineups will have him (26% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
+   "why": "About 36% of big-contest lineups will have him (38% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
    "section": "chalk"
   },
-  "Chuba Hubbard": {
+  "Chase Brown": {
    "verdict": "popular",
    "label": "Chalk to know",
-   "why": "About 20% of big-contest lineups will have him (24% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
+   "why": "About 29% of big-contest lineups will have him (30% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
    "section": "chalk"
   },
-  "George Kittle": {
+  "Patriots": {
    "verdict": "popular",
    "label": "Chalk to know",
-   "why": "About 19% of big-contest lineups will have him (19% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
+   "why": "About 20% of big-contest lineups will have him (23% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
    "section": "chalk"
   },
-  "Laquon Treadwell": {
+  "Trevor Lawrence": {
+   "verdict": "popular",
+   "label": "Chalk to know",
+   "why": "About 18% of big-contest lineups will have him (23% in single-entry). Not one of our picks or fades this week: fine to play, just not unique.",
+   "section": "chalk"
+  },
+  "Christian McCaffrey": {
    "verdict": "play",
    "label": "In a sample lineup",
    "why": "In our “Top projection” sample single-entry lineup.",
-   "section": "lineups"
-  },
-  "Darren Waller": {
-   "verdict": "play",
-   "label": "In a sample lineup",
-   "why": "In our “Top projection” sample single-entry lineup.",
-   "section": "lineups"
-  },
-  "Texans": {
-   "verdict": "play",
-   "label": "In a sample lineup",
-   "why": "In our “Top projection” sample single-entry lineup.",
-   "section": "lineups"
-  },
-  "Michael Penix Jr.": {
-   "verdict": "play",
-   "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
-   "section": "lineups"
-  },
-  "Ollie Gordon II": {
-   "verdict": "play",
-   "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
    "section": "lineups"
   },
   "Drake London": {
    "verdict": "play",
    "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
+   "why": "In our “Top projection” sample single-entry lineup.",
    "section": "lineups"
   },
-  "Parker Washington": {
+  "Tank Dell": {
    "verdict": "play",
    "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
+   "why": "In our “Top projection” sample single-entry lineup.",
    "section": "lineups"
   },
-  "Kyle Pitts Sr.": {
+  "Brenton Strange": {
    "verdict": "play",
    "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
+   "why": "In our “Top projection” sample single-entry lineup.",
    "section": "lineups"
   },
-  "Zach Charbonnet": {
+  "Garrett Wilson": {
    "verdict": "play",
    "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
+   "why": "In our “Top projection” sample single-entry lineup.",
    "section": "lineups"
   },
-  "Browns": {
+  "Chargers": {
    "verdict": "play",
    "label": "In a sample lineup",
-   "why": "In our “Different stack” sample single-entry lineup.",
+   "why": "In our “Top projection” sample single-entry lineup.",
    "section": "lineups"
   }
  }

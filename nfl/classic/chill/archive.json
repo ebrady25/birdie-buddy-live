@@ -1,7 +1,16 @@
 {
  "generated_by": "codex/classic/chill_classic.py",
- "updated_et": "2026-11-13T15:46-05:00",
+ "updated_et": "2026-11-29T10:54-05:00",
  "reads": [
+  {
+   "slug": "2026-w12-main",
+   "path": "nfl/classic/chill/2026-w12-main/",
+   "season": 2026,
+   "week": 12,
+   "sunday": "2026-11-29",
+   "stage": "sun_am",
+   "updated_et": "2026-11-29T10:54-05:00"
+  },
   {
    "slug": "2026-w10-main",
    "path": "nfl/classic/chill/2026-w10-main/",
