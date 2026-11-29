@@ -1,18 +1,18 @@
 {
  "mode": "live",
- "stamp": "10-sun_check_20261115-1145",
- "week": 10,
+ "stamp": "12-sun_am_20261129-1001",
+ "week": 12,
  "season": 2026,
- "sunday": "2026-11-15",
- "stage": "sun_check",
- "updated": "2026-11-15T11:51-05:00",
- "next_update": "Next update around 12:20 PM ET.",
+ "sunday": "2026-11-29",
+ "stage": "sun_am",
+ "updated": "2026-11-29T10:30-05:00",
+ "next_update": "Next update around 12:05 PM ET, when inactives for the 1 PM games are in.",
  "counts": {
-  "n_out": 10,
-  "n_q": 4,
+  "n_out": 7,
+  "n_q": 1,
   "n_roles": 10,
-  "n_moves": 17,
+  "n_moves": 0,
   "n_lines": 0,
-  "n": 41
+  "n": 18
  }
 }
