@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "slug": "2026-week-12-sunday",
+   "href": "2026-week-12-sunday.html",
+   "url": "https://birdiebuddy.io/nfl/articles/2026-week-12-sunday",
+   "title": "Week 12 Sunday update: Higgins trends out, the Bengals stack holds",
+   "dek": "Tee Higgins is 35% to play as of this morning but still projects at 15% owned, and Dohnte Meyers is the cheap Bengals pivot if he sits.",
+   "slot": "sun",
+   "week": 12,
+   "season": 2026,
+   "date": "2026-11-29",
+   "tldr": [
+    "Stack Joe Burrow with Ja'Marr Chase and Mike Gesicki: our top stack clears 75 points in 16% of 10,000 sims.",
+    "Tee Higgins is 35% to play as of this morning; if he sits, Dohnte Meyers (2% owned) is the Bengals pivot.",
+    "Jakobi Meyers projects at 75% owned, so play him for the price and find your leverage elsewhere."
+   ],
+   "published_utc": "2026-11-29T15:50:02+00:00"
+  },
+  {
    "slug": "2026-week-11-tnf-ind-hou",
    "href": "2026-week-11-tnf-ind-hou.html",
    "url": "https://birdiebuddy.io/nfl/articles/2026-week-11-tnf-ind-hou",
@@ -474,5 +491,5 @@
    "published_utc": "2026-10-14T14:51:20+00:00"
   }
  ],
- "updated_utc": "2026-11-20T01:19:14+00:00"
+ "updated_utc": "2026-11-29T15:50:02+00:00"
 }

@@ -1,25 +1,25 @@
 {
  "season": 2026,
- "week": 11,
- "week_label": "Week 11",
- "stage": "wed",
- "stage_label": "Wednesday numbers",
- "as_of": "2026-11-19 09:47 ET",
+ "week": 12,
+ "week_label": "Week 12",
+ "stage": "sun_am",
+ "stage_label": "Sunday AM update",
+ "as_of": "2026-11-29 10:30 ET",
  "counts": {
-  "games": 10,
+  "games": 9,
   "players": 94,
   "stacks": 10,
   "chalk": 12
  },
  "article": {
-  "title": "TNF showdown: Houston's 46% blowout path runs through Demercado",
-  "url": "https://birdiebuddy.io/nfl/articles/2026-week-11-tnf-ind-hou",
-  "date": "2026-11-19",
-  "slot": "TNF",
-  "week": 11
+  "title": "Week 12 Sunday update: Higgins trends out, the Bengals stack holds",
+  "url": "https://birdiebuddy.io/nfl/articles/2026-week-12-sunday",
+  "date": "2026-11-29",
+  "slot": "sun",
+  "week": 12
  },
  "results": {
-  "week": 10,
-  "href": "nfl/results/2026-w10/"
+  "week": 11,
+  "href": "nfl/results/2026-w11/"
  }
 }
