@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "slug": "2026-week-13-friday",
+   "href": "2026-week-13-friday.html",
+   "url": "https://birdiebuddy.io/nfl/articles/2026-week-13-friday",
+   "title": "Week 13 final call: stack the 53.7 total, get different late",
+   "dek": "DET@ATL is the slate's top game in 29.5% of our sims. Stack Detroit, bring back Bijan Robinson and find leverage in the 4 PM window.",
+   "slot": "fri",
+   "week": 13,
+   "season": 2026,
+   "date": "2026-12-04",
+   "tldr": [
+    "Stack Jared Goff, Amon-Ra St. Brown and Jameson Williams: 12.6% of our sims clear 75 DK points, the slate's best rate.",
+    "Bring Detroit back with Bijan Robinson rather than Drake London, the slate's most popular player at 34% projected owned.",
+    "Kirk Cousins, Justin Jefferson and T.J. Hockenson are the late stack, and Cousins projects at just 4% owned.",
+    "Fade Jayden Daniels for Josh Allen, whose 34.1-point ceiling is the best of any QB on the slate."
+   ],
+   "published_utc": "2026-12-04T21:04:42+00:00"
+  },
+  {
    "slug": "2026-week-12-sunday",
    "href": "2026-week-12-sunday.html",
    "url": "https://birdiebuddy.io/nfl/articles/2026-week-12-sunday",
@@ -491,5 +509,5 @@
    "published_utc": "2026-10-14T14:51:20+00:00"
   }
  ],
- "updated_utc": "2026-11-29T15:50:02+00:00"
+ "updated_utc": "2026-12-04T21:04:42+00:00"
 }
