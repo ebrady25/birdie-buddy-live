@@ -1,15 +1,50 @@
 {
  "season": 2026,
- "week": 12,
+ "week": 13,
  "slate": "DraftKings main slate",
  "method": "The Hype Index is our read on where the DFS crowd's attention is heading before lock (100 = the hottest name on the slate). When hype runs ahead of our ownership projection, the chalk is still forming.",
- "rows": [],
- "locked": [],
+ "rows": [
+  {
+   "rank": 1,
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "pos": "QB",
+   "salary": 6500,
+   "hype": 100,
+   "own": 1.8,
+   "verdict": "Hype ahead of ownership: chalk building",
+   "tone": "hot"
+  },
+  {
+   "rank": 2,
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "pos": "QB",
+   "salary": 6300,
+   "hype": 91,
+   "own": 12.0,
+   "verdict": "Ownership already priced in",
+   "tone": "even"
+  }
+ ],
+ "locked": [
+  {
+   "rank": 3
+  },
+  {
+   "rank": 4
+  },
+  {
+   "rank": 5
+  }
+ ],
  "cta": {
   "label": "See all players · Members",
   "href": "pricing.html"
  },
- "show": false,
- "own_status": "none",
- "note": "The Hype Index for this week posts Tuesday."
+ "show": true,
+ "updated": "Fri Dec 4, 2:25 PM ET",
+ "updated_iso": "2026-12-04T14:25-05:00",
+ "own_status": "ok",
+ "own_stage": "fri"
 }

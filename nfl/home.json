@@ -1,12 +1,12 @@
 {
  "season": 2026,
- "week": 12,
- "week_label": "Week 12",
- "stage": "sun_am",
- "stage_label": "Sunday AM update",
- "as_of": "2026-11-29 10:57 ET",
+ "week": 13,
+ "week_label": "Week 13",
+ "stage": "fri",
+ "stage_label": "Friday final numbers",
+ "as_of": "2026-12-04 14:37 ET",
  "counts": {
-  "games": 9,
+  "games": 11,
   "players": 94,
   "stacks": 10,
   "chalk": 12
@@ -18,8 +18,5 @@
   "slot": "sun",
   "week": 12
  },
- "results": {
-  "week": 11,
-  "href": "nfl/results/2026-w11/"
- }
+ "results": null
 }
