@@ -1,18 +1,18 @@
 {
  "mode": "live",
- "stamp": "12-sun_check_20261129-1145",
- "week": 12,
+ "stamp": "13-sun_check_20261206-1145",
+ "week": 13,
  "season": 2026,
- "sunday": "2026-11-29",
+ "sunday": "2026-12-06",
  "stage": "sun_check",
- "updated": "2026-11-29T11:47-05:00",
+ "updated": "2026-12-06T11:48-05:00",
  "next_update": "Next update around 12:20 PM ET.",
  "counts": {
-  "n_out": 6,
-  "n_q": 1,
+  "n_out": 11,
+  "n_q": 7,
   "n_roles": 10,
-  "n_moves": 0,
-  "n_lines": 0,
-  "n": 17
+  "n_moves": 24,
+  "n_lines": 4,
+  "n": 56
  }
 }
