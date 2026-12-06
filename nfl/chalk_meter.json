@@ -6,23 +6,23 @@
  "rows": [
   {
    "rank": 1,
-   "player": "Trevor Lawrence",
-   "team": "JAX",
+   "player": "Cam Ward",
+   "team": "TEN",
    "pos": "QB",
-   "salary": 6500,
+   "salary": 5700,
    "hype": 100,
-   "own": 1.8,
+   "own": 0.0,
    "verdict": "Hype ahead of ownership: chalk building",
    "tone": "hot"
   },
   {
    "rank": 2,
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "pos": "QB",
-   "salary": 6300,
-   "hype": 91,
-   "own": 12.0,
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "pos": "RB",
+   "salary": 10000,
+   "hype": 95,
+   "own": 32.3,
    "verdict": "Ownership already priced in",
    "tone": "even"
   }
@@ -43,8 +43,8 @@
   "href": "pricing.html"
  },
  "show": true,
- "updated": "Fri Dec 4, 2:25 PM ET",
- "updated_iso": "2026-12-04T14:25-05:00",
+ "updated": "Sun Dec 6, 11:48 AM ET",
+ "updated_iso": "2026-12-06T11:48-05:00",
  "own_status": "ok",
- "own_stage": "fri"
+ "own_stage": "sun_check"
 }
