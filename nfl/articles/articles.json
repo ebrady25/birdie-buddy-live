@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "slug": "2026-week-14-wednesday",
+   "href": "2026-week-14-wednesday.html",
+   "url": "https://birdiebuddy.io/nfl/articles/2026-week-14-wednesday",
+   "title": "Week 14 first look: Detroit's 54-point game and who's crowding it",
+   "dek": "TEN@DET towers over the slate. We stack the Lions, bring it back with Pollard, and let the field have Carnell Tate and Cam Ward.",
+   "slot": "wed",
+   "week": 14,
+   "season": 2026,
+   "date": "2026-12-09",
+   "tldr": [
+    "Goff, St. Brown and Jameson Williams is the slate's best stack, with an 83-point ceiling; the field knows it, so build around it differently.",
+    "Bring the Lions stack back with Tony Pollard, not Carnell Tate, who projects at 30% owned with a shoulder question.",
+    "Burrow, Chase and Gesicki is the low-owned alternative at 3% projected for Burrow, but his ankle needs news before lock.",
+    "Fade Zach Charbonnet at 25% projected; Blake Corum has a higher ceiling at 6% in a bigger game total."
+   ],
+   "published_utc": "2026-12-10T00:32:59+00:00"
+  },
+  {
    "slug": "2026-week-13-sunday",
    "href": "2026-week-13-sunday.html",
    "url": "https://birdiebuddy.io/nfl/articles/2026-week-13-sunday",
@@ -526,5 +544,5 @@
    "published_utc": "2026-10-14T14:51:20+00:00"
   }
  ],
- "updated_utc": "2026-12-06T16:03:37+00:00"
+ "updated_utc": "2026-12-10T00:32:59+00:00"
 }
