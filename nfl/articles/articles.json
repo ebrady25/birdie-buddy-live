@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "slug": "2026-week-14-friday",
+   "href": "2026-week-14-friday.html",
+   "url": "https://birdiebuddy.io/nfl/articles/2026-week-14-friday",
+   "title": "Week 14 final call: Detroit's 32-point total and the Burrow pivot",
+   "dek": "Detroit is the slate's best stack and the field knows it. Eat the right chalk there, then get different in Cincinnati.",
+   "slot": "fri",
+   "week": 14,
+   "season": 2026,
+   "date": "2026-12-11",
+   "tldr": [
+    "Stack Goff, St. Brown and Jameson Williams: it clears 75 points in 17% of our sims, the best on the slate, and it's crowded.",
+    "Get different with Burrow, Chase and Gesicki: Burrow projects at 3% owned in a game whose total rose to 48.3.",
+    "Eat Carnell Tate at 32% projected owned; fade Cam Ward at 18%, whose 7% optimal rate trails his ownership.",
+    "Watch Jahmyr Gibbs (questionable, 80% to play in our sims) before the 1 PM lock; Sione Vaki is the pivot."
+   ],
+   "published_utc": "2026-12-11T21:03:25+00:00"
+  },
+  {
    "slug": "2026-week-14-wednesday",
    "href": "2026-week-14-wednesday.html",
    "url": "https://birdiebuddy.io/nfl/articles/2026-week-14-wednesday",
@@ -544,5 +562,5 @@
    "published_utc": "2026-10-14T14:51:20+00:00"
   }
  ],
- "updated_utc": "2026-12-10T00:32:59+00:00"
+ "updated_utc": "2026-12-11T21:03:25+00:00"
 }
