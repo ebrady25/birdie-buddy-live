@@ -1,6 +1,6 @@
 {
  "generated_by": "codex/classic/chill_classic.py",
- "updated_et": "2026-12-11T15:47-05:00",
+ "updated_et": "2026-12-13T09:17-05:00",
  "reads": [
   {
    "slug": "2026-w14-main",
@@ -8,8 +8,8 @@
    "season": 2026,
    "week": 14,
    "sunday": "2026-12-13",
-   "stage": "fri",
-   "updated_et": "2026-12-11T15:47-05:00"
+   "stage": "sun_am",
+   "updated_et": "2026-12-13T09:17-05:00"
   },
   {
    "slug": "2026-w13-main",
