@@ -6,25 +6,25 @@
  "rows": [
   {
    "rank": 1,
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "pos": "RB",
-   "salary": 9700,
+   "player": "Cam Ward",
+   "team": "TEN",
+   "pos": "QB",
+   "salary": 6000,
    "hype": 100,
-   "own": 26.5,
+   "own": 7.7,
    "verdict": "Hype ahead of ownership: chalk building",
    "tone": "hot"
   },
   {
    "rank": 2,
-   "player": "Cam Ward",
-   "team": "TEN",
+   "player": "Patrick Mahomes",
+   "team": "KC",
    "pos": "QB",
-   "salary": 6000,
-   "hype": 73,
-   "own": 14.7,
-   "verdict": "Owned more than hyped: quiet chalk",
-   "tone": "quiet"
+   "salary": 6100,
+   "hype": 92,
+   "own": 9.2,
+   "verdict": "Hype ahead of ownership: chalk building",
+   "tone": "hot"
   }
  ],
  "locked": [
@@ -43,8 +43,8 @@
   "href": "pricing.html"
  },
  "show": true,
- "updated": "Sun Dec 13, 8:22 AM ET",
- "updated_iso": "2026-12-13T08:22-05:00",
+ "updated": "Sun Dec 13, 11:49 AM ET",
+ "updated_iso": "2026-12-13T11:49-05:00",
  "own_status": "ok",
- "own_stage": "sun_am"
+ "own_stage": "sun_check"
 }
