@@ -1,50 +1,15 @@
 {
  "season": 2026,
- "week": 14,
+ "week": 15,
  "slate": "DraftKings main slate",
  "method": "The Hype Index is our read on where the DFS crowd's attention is heading before lock (100 = the hottest name on the slate). When hype runs ahead of our ownership projection, the chalk is still forming.",
- "rows": [
-  {
-   "rank": 1,
-   "player": "Cam Ward",
-   "team": "TEN",
-   "pos": "QB",
-   "salary": 6000,
-   "hype": 100,
-   "own": 7.7,
-   "verdict": "Hype ahead of ownership: chalk building",
-   "tone": "hot"
-  },
-  {
-   "rank": 2,
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "pos": "QB",
-   "salary": 6100,
-   "hype": 92,
-   "own": 9.2,
-   "verdict": "Hype ahead of ownership: chalk building",
-   "tone": "hot"
-  }
- ],
- "locked": [
-  {
-   "rank": 3
-  },
-  {
-   "rank": 4
-  },
-  {
-   "rank": 5
-  }
- ],
+ "rows": [],
+ "locked": [],
  "cta": {
   "label": "See all players · Members",
   "href": "pricing.html"
  },
- "show": true,
- "updated": "Sun Dec 13, 11:49 AM ET",
- "updated_iso": "2026-12-13T11:49-05:00",
- "own_status": "ok",
- "own_stage": "sun_check"
+ "show": false,
+ "own_status": "none",
+ "note": "The Hype Index for this week posts Tuesday."
 }
