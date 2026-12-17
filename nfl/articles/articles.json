@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "slug": "2026-week-15-wednesday",
+   "href": "2026-week-15-wednesday.html",
+   "url": "https://birdiebuddy.io/nfl/articles/2026-week-15-wednesday",
+   "title": "Week 15 first look: the 55.9-point game and the Dallas way around it",
+   "dek": "Cincinnati-Carolina is the best game on the slate and the field knows it. Dallas, with its QB at 5% projected ownership, is the cleaner way to get different.",
+   "slot": "wed",
+   "week": 15,
+   "season": 2026,
+   "date": "2026-12-16",
+   "tldr": [
+    "Burrow, Chase and Higgins is the slate's best stack, clearing 75 points in 29% of our sims; expect a crowd.",
+    "Dak Prescott is the leverage QB: 5% projected ownership in the slate's second-highest total.",
+    "We eat Jonathan Taylor: his 22% optimal rate is the best at running back and earns his chalk.",
+    "Fade the Packers DST at 14% projected ownership; the cheaper, less-owned Ravens are the swap."
+   ],
+   "published_utc": "2026-12-17T00:32:41+00:00"
+  },
+  {
    "slug": "2026-week-14-sunday",
    "href": "2026-week-14-sunday.html",
    "url": "https://birdiebuddy.io/nfl/articles/2026-week-14-sunday",
@@ -579,5 +597,5 @@
    "published_utc": "2026-10-14T14:51:20+00:00"
   }
  ],
- "updated_utc": "2026-12-13T14:32:12+00:00"
+ "updated_utc": "2026-12-17T00:32:41+00:00"
 }
