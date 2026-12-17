@@ -1,6 +1,6 @@
 {
   "week": "2026 Week 15",
-  "generated_at": "2026-12-16T13:31:05-05:00",
+  "generated_at": "2026-12-17T11:00:34-05:00",
   "sources": {
     "players": "DraftKings public lobby + draftables API",
     "lines": "The Odds API (median of US books)",
@@ -14,7 +14,7 @@
       "fav": "SF",
       "dog": "LAC",
       "spread": 10.5,
-      "total": 50.5,
+      "total": 51.0,
       "env": "dome",
       "players": {
         "fav": {
@@ -52,7 +52,7 @@
       "fav": "SEA",
       "dog": "PHI",
       "spread": 11.5,
-      "total": 39.5,
+      "total": 39.0,
       "env": "outdoor_mild",
       "players": {
         "fav": {
@@ -75,8 +75,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-19T17:00:00",
       "roof": "outdoors",
-      "wind": 3.5,
-      "temp": 40,
+      "wind": 4.2,
+      "temp": 39,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -113,7 +113,7 @@
       "week": "2026 W15",
       "kickoff": "2026-12-19T20:20:00",
       "roof": "outdoors",
-      "wind": 11.5,
+      "wind": 13.2,
       "temp": 31,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
@@ -171,7 +171,7 @@
       "dog": "BAL",
       "spread": 2.5,
       "total": 39.5,
-      "env": "wind_10_14",
+      "env": "outdoor_mild",
       "players": {
         "fav": {
           "QB": "Rudolph",
@@ -193,8 +193,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 10.5,
-      "temp": 42,
+      "wind": 9.5,
+      "temp": 44,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -237,8 +237,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 5.5,
-      "temp": 53,
+      "wind": 5.7,
+      "temp": 52,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -279,8 +279,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 11.6,
-      "temp": 44,
+      "wind": 10.3,
+      "temp": 46,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -299,7 +299,7 @@
       "dog": "MIA",
       "spread": 13.5,
       "total": 42.5,
-      "env": "outdoor_mild",
+      "env": "wind_10_14",
       "players": {
         "fav": {
           "QB": "Love",
@@ -321,8 +321,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 7.2,
-      "temp": 38,
+      "wind": 11.9,
+      "temp": 40,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -365,8 +365,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 7.1,
-      "temp": 62,
+      "wind": 7.3,
+      "temp": 61,
       "line_source": "The Odds API",
       "roof_source": "DraftKings (retractable roof, nflverse undecided)",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -407,8 +407,8 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 6.0,
-      "temp": 54,
+      "wind": 7.8,
+      "temp": 55,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
@@ -449,13 +449,139 @@
       "week": "2026 W15",
       "kickoff": "2026-12-20T13:00:00",
       "roof": "outdoors",
-      "wind": 6.2,
-      "temp": 62,
+      "wind": 6.3,
+      "temp": 64,
       "line_source": "The Odds API",
       "roof_source": "nflverse",
       "weather_source": "Open-Meteo forecast (3 h from kickoff)",
       "dk_draft_group": 158289,
       "players_source": "DraftKings draftables API · draft group 158289",
+      "tier": "sunday",
+      "attack": {
+        "on": false,
+        "reasons": []
+      }
+    },
+    {
+      "id": "w15_nyj_ari",
+      "label": "NYJ @ ARI · Sun 4pm",
+      "fav": "NYJ",
+      "dog": "ARI",
+      "spread": 5.0,
+      "total": 43.5,
+      "env": "outdoor_mild",
+      "players": {
+        "fav": {
+          "QB": "Smith",
+          "RB": "Hall",
+          "WR1": "Wilson",
+          "TE1": "Taylor",
+          "K": "Sanders",
+          "DST": "Jets"
+        },
+        "dog": {
+          "QB": "C. Beck",
+          "RB": "Allgeier",
+          "WR1": "Wallace",
+          "TE1": "McBride",
+          "K": "Ryland",
+          "DST": "Cardinals"
+        }
+      },
+      "week": "2026 W15",
+      "kickoff": "2026-12-20T16:05:00",
+      "roof": "outdoors",
+      "wind": 4.1,
+      "temp": 71,
+      "line_source": "The Odds API",
+      "roof_source": "DraftKings (retractable roof, nflverse undecided)",
+      "weather_source": "Open-Meteo forecast (3 h from kickoff)",
+      "dk_draft_group": 158297,
+      "players_source": "DraftKings draftables API · draft group 158297",
+      "tier": "sunday",
+      "attack": {
+        "on": false,
+        "reasons": []
+      }
+    },
+    {
+      "id": "w15_dal_lar",
+      "label": "DAL @ LAR · Sun 4pm",
+      "fav": "LAR",
+      "dog": "DAL",
+      "spread": 3.5,
+      "total": 51.5,
+      "env": "dome",
+      "players": {
+        "fav": {
+          "QB": "Stafford",
+          "RB": "Corum",
+          "WR1": "Mumpfield",
+          "TE1": "Higbee",
+          "K": "McManus",
+          "DST": "Rams"
+        },
+        "dog": {
+          "QB": "Prescott",
+          "RB": "J. Williams",
+          "WR1": "Lamb",
+          "TE1": "Ferguson",
+          "K": "Aubrey",
+          "DST": "Cowboys"
+        }
+      },
+      "week": "2026 W15",
+      "kickoff": "2026-12-20T16:25:00",
+      "roof": "dome",
+      "wind": 0,
+      "temp": null,
+      "line_source": "The Odds API",
+      "roof_source": "nflverse",
+      "weather_source": "none (dome)",
+      "dk_draft_group": 158299,
+      "players_source": "DraftKings draftables API · draft group 158299",
+      "tier": "sunday",
+      "attack": {
+        "on": false,
+        "reasons": []
+      }
+    },
+    {
+      "id": "w15_den_lv",
+      "label": "DEN @ LV · Sun 4pm",
+      "fav": "DEN",
+      "dog": "LV",
+      "spread": 7.0,
+      "total": 45.0,
+      "env": "dome",
+      "players": {
+        "fav": {
+          "QB": "Nix",
+          "RB": "Coleman",
+          "WR1": "Bryant",
+          "TE1": "Engram",
+          "K": "Lutz",
+          "DST": "Broncos"
+        },
+        "dog": {
+          "QB": "Mendoza",
+          "RB": "Jeanty",
+          "WR1": "Tucker",
+          "TE1": "Bowers",
+          "K": "Matsuzawa",
+          "DST": "Raiders"
+        }
+      },
+      "week": "2026 W15",
+      "kickoff": "2026-12-20T16:25:00",
+      "roof": "dome",
+      "wind": 0,
+      "temp": null,
+      "line_source": "The Odds API",
+      "roof_source": "nflverse",
+      "weather_source": "none (dome)",
+      "dk_draft_group": 158298,
+      "players_source": "DraftKings draftables API · draft group 158298",
       "tier": "sunday",
       "attack": {
         "on": false,
