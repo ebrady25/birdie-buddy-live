@@ -4,8 +4,8 @@
  "season": 2026,
  "week": 15,
  "source": "birdiebuddy",
- "as_of": "2026-12-16 17:58 ET",
- "stage": "wed",
+ "as_of": "2026-12-18 14:12 ET",
+ "stage": "fri",
  "about": "DraftKings Week 15 Sunday main slate: name, position, team, opponent and salary, with our projected ownership (own = large-field GPP %, own_se = single-entry %). No DK ids: drop your DKSalaries.csv in the Lab for upload ids.",
  "has": {
   "own": true,
@@ -20,8 +20,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 8800,
-   "own": 20.3,
-   "own_se": 23.3
+   "own": 18.9,
+   "own_se": 21.2
   },
   {
    "name": "Ja'Marr Chase",
@@ -29,8 +29,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 8100,
-   "own": 32.9,
-   "own_se": 40.6
+   "own": 37.3,
+   "own_se": 46.5
   },
   {
    "name": "Chuba Hubbard",
@@ -38,8 +38,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 8000,
-   "own": 14.4,
-   "own_se": 15.3
+   "own": 17.1,
+   "own_se": 18.6
   },
   {
    "name": "Bijan Robinson",
@@ -47,8 +47,8 @@
    "team": "ATL",
    "opp": "WAS",
    "sal": 7700,
-   "own": 10.9,
-   "own_se": 11.1
+   "own": 10.8,
+   "own_se": 10.9
   },
   {
    "name": "Matthew Golden",
@@ -56,8 +56,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 7600,
-   "own": 17.5,
-   "own_se": 19.6
+   "own": 17.7,
+   "own_se": 19.7
   },
   {
    "name": "Christian Watson",
@@ -65,8 +65,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 7500,
-   "own": 10.7,
-   "own_se": 11.1
+   "own": 10.4,
+   "own_se": 10.7
   },
   {
    "name": "Zay Flowers",
@@ -74,8 +74,8 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 7400,
-   "own": 7.2,
-   "own_se": 7.0
+   "own": 7.0,
+   "own_se": 6.7
   },
   {
    "name": "George Pickens",
@@ -83,8 +83,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 7300,
-   "own": 8.9,
-   "own_se": 9.0
+   "own": 8.6,
+   "own_se": 8.6
   },
   {
    "name": "Jonathan Taylor",
@@ -92,8 +92,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 7300,
-   "own": 18.9,
-   "own_se": 20.8
+   "own": 16.6,
+   "own_se": 17.9
   },
   {
    "name": "Joe Burrow",
@@ -101,8 +101,17 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 7200,
-   "own": 16.4,
-   "own_se": 19.1
+   "own": 16.7,
+   "own_se": 19.4
+  },
+  {
+   "name": "Parker Washington",
+   "pos": "WR",
+   "team": "JAX",
+   "opp": "HOU",
+   "sal": 7200,
+   "own": 3.5,
+   "own_se": 3.0
   },
   {
    "name": "Tony Pollard",
@@ -110,8 +119,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 7200,
-   "own": 17.9,
-   "own_se": 19.6
+   "own": 18.6,
+   "own_se": 20.3
   },
   {
    "name": "Tee Higgins",
@@ -119,8 +128,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 7100,
-   "own": 11.4,
-   "own_se": 12.0
+   "own": 12.1,
+   "own_se": 12.8
   },
   {
    "name": "Blake Corum",
@@ -128,8 +137,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 7000,
-   "own": 18.9,
-   "own_se": 20.8
+   "own": 20.4,
+   "own_se": 22.6
   },
   {
    "name": "Malik Nabers",
@@ -138,7 +147,7 @@
    "opp": "CLE",
    "sal": 7000,
    "own": 8.0,
-   "own_se": 8.0
+   "own_se": 7.9
   },
   {
    "name": "Bhayshul Tuten",
@@ -146,9 +155,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 6900,
-   "own": 3.0,
-   "own_se": 2.5,
-   "status": "Q"
+   "own": 2.2,
+   "own_se": 1.8
   },
   {
    "name": "Carnell Tate",
@@ -156,8 +164,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 6900,
-   "own": 16.4,
-   "own_se": 18.1
+   "own": 16.5,
+   "own_se": 18.2
   },
   {
    "name": "Javonte Williams",
@@ -165,8 +173,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 6800,
-   "own": 10.7,
-   "own_se": 10.9
+   "own": 10.6,
+   "own_se": 10.7
   },
   {
    "name": "Trey McBride",
@@ -174,8 +182,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 6800,
-   "own": 10.1,
-   "own_se": 11.1
+   "own": 11.6,
+   "own_se": 12.8
   },
   {
    "name": "Dak Prescott",
@@ -183,8 +191,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 6700,
-   "own": 4.5,
-   "own_se": 4.3
+   "own": 4.9,
+   "own_se": 4.8
   },
   {
    "name": "Jonah Coleman",
@@ -192,8 +200,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 6700,
-   "own": 11.4,
-   "own_se": 11.7
+   "own": 11.2,
+   "own_se": 11.4
   },
   {
    "name": "Nico Collins",
@@ -201,8 +209,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 6700,
-   "own": 7.1,
-   "own_se": 7.0
+   "own": 7.0,
+   "own_se": 6.8
   },
   {
    "name": "Brock Bowers",
@@ -210,9 +218,8 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 6600,
-   "own": 5.9,
-   "own_se": 6.0,
-   "status": "Q"
+   "own": 6.7,
+   "own_se": 6.8
   },
   {
    "name": "Chase Brown",
@@ -220,8 +227,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 6600,
-   "own": 12.2,
-   "own_se": 12.7
+   "own": 13.4,
+   "own_se": 14.0
   },
   {
    "name": "Chris Olave",
@@ -229,8 +236,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 6600,
-   "own": 5.7,
-   "own_se": 5.4
+   "own": 6.6,
+   "own_se": 6.4
   },
   {
    "name": "Drake London",
@@ -238,8 +245,8 @@
    "team": "ATL",
    "opp": "WAS",
    "sal": 6500,
-   "own": 10.8,
-   "own_se": 11.2
+   "own": 11.2,
+   "own_se": 11.7
   },
   {
    "name": "Jayden Daniels",
@@ -247,8 +254,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 6500,
-   "own": 2.6,
-   "own_se": 2.3
+   "own": 2.7,
+   "own_se": 2.4
   },
   {
    "name": "C.J. Stroud",
@@ -256,8 +263,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 6400,
-   "own": 2.8,
-   "own_se": 2.5
+   "own": 2.7,
+   "own_se": 2.4
   },
   {
    "name": "Tetairoa McMillan",
@@ -265,8 +272,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 6400,
-   "own": 15.9,
-   "own_se": 17.5
+   "own": 17.4,
+   "own_se": 19.3
   },
   {
    "name": "Bryce Young",
@@ -274,8 +281,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 6300,
-   "own": 7.6,
-   "own_se": 7.9
+   "own": 8.0,
+   "own_se": 8.4
   },
   {
    "name": "Josh Jacobs",
@@ -283,9 +290,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 6300,
-   "own": 12.5,
-   "own_se": 13.0,
-   "status": "Q"
+   "own": 13.8,
+   "own_se": 14.5
   },
   {
    "name": "Derrick Henry",
@@ -294,7 +300,7 @@
    "opp": "PIT",
    "sal": 6200,
    "own": 7.8,
-   "own_se": 7.6
+   "own_se": 7.5
   },
   {
    "name": "Garrett Wilson",
@@ -306,22 +312,13 @@
    "own_se": 6.6
   },
   {
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "team": "JAX",
-   "opp": "HOU",
-   "sal": 6200,
-   "own": 1.4,
-   "own_se": 1.2
-  },
-  {
    "name": "Cam Ward",
    "pos": "QB",
    "team": "TEN",
    "opp": "IND",
    "sal": 6100,
-   "own": 4.7,
-   "own_se": 4.5
+   "own": 4.8,
+   "own_se": 4.6
   },
   {
    "name": "Jaylen Warren",
@@ -329,8 +326,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 6100,
-   "own": 10.3,
-   "own_se": 10.4
+   "own": 9.5,
+   "own_se": 9.4
   },
   {
    "name": "Breece Hall",
@@ -347,8 +344,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 6000,
-   "own": 7.0,
-   "own_se": 7.1
+   "own": 7.1,
+   "own_se": 7.2
   },
   {
    "name": "Chris Rodriguez Jr.",
@@ -357,7 +354,7 @@
    "opp": "HOU",
    "sal": 5900,
    "own": 0.1,
-   "own_se": 0.1
+   "own_se": 0.0
   },
   {
    "name": "Jakobi Meyers",
@@ -365,8 +362,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 5900,
-   "own": 7.0,
-   "own_se": 6.8
+   "own": 2.8,
+   "own_se": 2.3
   },
   {
    "name": "Bo Nix",
@@ -375,7 +372,7 @@
    "opp": "LV",
    "sal": 5800,
    "own": 6.3,
-   "own_se": 6.4
+   "own_se": 6.3
   },
   {
    "name": "Cam Skattebo",
@@ -383,8 +380,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 5800,
-   "own": 4.3,
-   "own_se": 3.8
+   "own": 4.9,
+   "own_se": 4.4
   },
   {
    "name": "Isaiah Likely",
@@ -392,8 +389,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 5800,
-   "own": 7.9,
-   "own_se": 8.4
+   "own": 8.1,
+   "own_se": 8.6
   },
   {
    "name": "KC Concepcion Jr.",
@@ -401,8 +398,8 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 5800,
-   "own": 4.1,
-   "own_se": 3.7
+   "own": 4.8,
+   "own_se": 4.4
   },
   {
    "name": "Ashton Jeanty",
@@ -410,8 +407,8 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 5700,
-   "own": 6.2,
-   "own_se": 5.8
+   "own": 6.8,
+   "own_se": 6.4
   },
   {
    "name": "DK Metcalf",
@@ -419,8 +416,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 5700,
-   "own": 3.3,
-   "own_se": 2.9
+   "own": 3.5,
+   "own_se": 3.1
   },
   {
    "name": "Matthew Stafford",
@@ -428,8 +425,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 5700,
-   "own": 7.2,
-   "own_se": 7.5
+   "own": 7.8,
+   "own_se": 8.2
   },
   {
    "name": "Jacory Croskey-Merritt",
@@ -437,8 +434,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 5600,
-   "own": 7.7,
-   "own_se": 7.5
+   "own": 7.1,
+   "own_se": 6.8
   },
   {
    "name": "Stefon Diggs",
@@ -446,8 +443,17 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 5600,
-   "own": 7.2,
-   "own_se": 7.0
+   "own": 6.9,
+   "own_se": 6.6
+  },
+  {
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "team": "NO",
+   "opp": "TB",
+   "sal": 5600,
+   "own": 1.6,
+   "own_se": 1.3
   },
   {
    "name": "Woody Marks",
@@ -455,8 +461,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 5600,
-   "own": 10.9,
-   "own_se": 11.1
+   "own": 8.2,
+   "own_se": 8.0
   },
   {
    "name": "Anthony Richardson Sr.",
@@ -464,8 +470,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 5500,
-   "own": 7.4,
-   "own_se": 7.7
+   "own": 8.0,
+   "own_se": 8.3
   },
   {
    "name": "Braelon Allen",
@@ -473,8 +479,8 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 5500,
-   "own": 2.9,
-   "own_se": 2.4
+   "own": 3.2,
+   "own_se": 2.7
   },
   {
    "name": "Kyren Williams",
@@ -482,8 +488,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 5500,
-   "own": 3.6,
-   "own_se": 3.2
+   "own": 4.0,
+   "own_se": 3.5
   },
   {
    "name": "Baker Mayfield",
@@ -500,8 +506,8 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 5400,
-   "own": 2.3,
-   "own_se": 1.9
+   "own": 3.1,
+   "own_se": 2.6
   },
   {
    "name": "Jalen Coker",
@@ -509,8 +515,17 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 5400,
-   "own": 8.5,
-   "own_se": 8.6
+   "own": 10.6,
+   "own_se": 10.9
+  },
+  {
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "team": "MIA",
+   "opp": "GB",
+   "sal": 5400,
+   "own": 2.4,
+   "own_se": 1.9
   },
   {
    "name": "Geno Smith",
@@ -518,7 +533,7 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 5300,
-   "own": 4.1,
+   "own": 4.2,
    "own_se": 3.9
   },
   {
@@ -527,8 +542,8 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 5300,
-   "own": 5.7,
-   "own_se": 5.8
+   "own": 6.2,
+   "own_se": 6.3
   },
   {
    "name": "Pat Bryant",
@@ -554,8 +569,8 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 5200,
-   "own": 2.1,
-   "own_se": 1.7
+   "own": 2.5,
+   "own_se": 2.1
   },
   {
    "name": "RJ Harvey",
@@ -563,8 +578,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 5200,
-   "own": 2.7,
-   "own_se": 2.2
+   "own": 2.5,
+   "own_se": 2.0
   },
   {
    "name": "Shedeur Sanders",
@@ -572,8 +587,8 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 5200,
-   "own": 3.9,
-   "own_se": 3.6
+   "own": 4.0,
+   "own_se": 3.8
   },
   {
    "name": "J.J. McCarthy",
@@ -581,8 +596,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 5100,
-   "own": 3.3,
-   "own_se": 3.0
+   "own": 2.9,
+   "own_se": 2.6
   },
   {
    "name": "Jaylen Waddle",
@@ -590,8 +605,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 5100,
-   "own": 3.6,
-   "own_se": 3.2
+   "own": 4.1,
+   "own_se": 3.7
   },
   {
    "name": "Rico Dowdle",
@@ -600,8 +615,7 @@
    "opp": "BAL",
    "sal": 5100,
    "own": 1.1,
-   "own_se": 0.8,
-   "status": "Q"
+   "own_se": 0.8
   },
   {
    "name": "Tyler Allgeier",
@@ -609,8 +623,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 5100,
-   "own": 8.1,
-   "own_se": 7.9
+   "own": 4.4,
+   "own_se": 3.9
   },
   {
    "name": "Emeka Egbuka",
@@ -619,7 +633,7 @@
    "opp": "NO",
    "sal": 5000,
    "own": 10.3,
-   "own_se": 10.7
+   "own_se": 10.5
   },
   {
    "name": "Fernando Mendoza",
@@ -627,8 +641,8 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 5000,
-   "own": 3.0,
-   "own_se": 2.7
+   "own": 2.7,
+   "own_se": 2.4
   },
   {
    "name": "Jonathon Brooks",
@@ -636,8 +650,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 5000,
-   "own": 0.4,
-   "own_se": 0.2
+   "own": 0.2,
+   "own_se": 0.1
   },
   {
    "name": "Tyrone Tracy Jr.",
@@ -645,8 +659,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 5000,
-   "own": 0.4,
-   "own_se": 0.2
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Ameer Abdullah",
@@ -663,8 +677,8 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 4900,
-   "own": 0.1,
-   "own_se": 0.1
+   "own": 0.0,
+   "own_se": 0.0
   },
   {
    "name": "Jordyn Tyson",
@@ -672,8 +686,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 4900,
-   "own": 1.5,
-   "own_se": 1.2
+   "own": 1.6,
+   "own_se": 1.3
   },
   {
    "name": "Josh Cameron",
@@ -681,8 +695,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 4900,
-   "own": 1.1,
-   "own_se": 0.8
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Mason Rudolph",
@@ -699,8 +713,17 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 4900,
-   "own": 0.3,
-   "own_se": 0.2
+   "own": 0.5,
+   "own_se": 0.3
+  },
+  {
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "team": "WAS",
+   "opp": "ATL",
+   "sal": 4800,
+   "own": 3.2,
+   "own_se": 2.7
   },
   {
    "name": "Denzel Boston",
@@ -708,7 +731,7 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 4800,
-   "own": 1.5,
+   "own": 1.6,
    "own_se": 1.2
   },
   {
@@ -727,17 +750,7 @@
    "opp": "TEN",
    "sal": 4800,
    "own": 0.5,
-   "own_se": 0.3,
-   "status": "Q"
-  },
-  {
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "team": "NO",
-   "opp": "TB",
-   "sal": 4800,
-   "own": 2.9,
-   "own_se": 2.7
+   "own_se": 0.3
   },
   {
    "name": "Adonai Mitchell",
@@ -745,8 +758,8 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 4700,
-   "own": 2.3,
-   "own_se": 1.9
+   "own": 2.2,
+   "own_se": 1.8
   },
   {
    "name": "Caleb Douglas",
@@ -754,8 +767,8 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 4700,
-   "own": 3.0,
-   "own_se": 2.6
+   "own": 2.9,
+   "own_se": 2.5
   },
   {
    "name": "Jacoby Brissett",
@@ -763,8 +776,8 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 4700,
-   "own": 3.0,
-   "own_se": 2.7
+   "own": 3.3,
+   "own_se": 3.0
   },
   {
    "name": "Justice Hill",
@@ -772,7 +785,7 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 4700,
-   "own": 1.1,
+   "own": 1.2,
    "own_se": 0.8
   },
   {
@@ -782,7 +795,7 @@
    "opp": "DEN",
    "sal": 4700,
    "own": 0.4,
-   "own_se": 0.2
+   "own_se": 0.3
   },
   {
    "name": "Austin Ekeler",
@@ -790,8 +803,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 4600,
-   "own": 1.2,
-   "own_se": 0.9
+   "own": 0.9,
+   "own_se": 0.7
   },
   {
    "name": "Kaleb Johnson",
@@ -799,7 +812,7 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 4600,
-   "own": 0.3,
+   "own": 0.4,
    "own_se": 0.2
   },
   {
@@ -808,8 +821,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 4600,
-   "own": 0.6,
-   "own_se": 0.4
+   "own": 0.7,
+   "own_se": 0.5
   },
   {
    "name": "Konata Mumpfield",
@@ -817,8 +830,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 4600,
-   "own": 8.9,
-   "own_se": 9.0
+   "own": 9.8,
+   "own_se": 10.0
   },
   {
    "name": "Tre Tucker",
@@ -826,8 +839,8 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 4600,
-   "own": 2.6,
-   "own_se": 2.2
+   "own": 2.2,
+   "own_se": 1.8
   },
   {
    "name": "Alvin Kamara",
@@ -853,8 +866,17 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 4500,
-   "own": 2.2,
-   "own_se": 1.8
+   "own": 2.1,
+   "own_se": 1.7
+  },
+  {
+   "name": "Bam Knight",
+   "pos": "RB",
+   "team": "ARI",
+   "opp": "NYJ",
+   "sal": 4400,
+   "own": 0.7,
+   "own_se": 0.5
   },
   {
    "name": "Devaughn Vele",
@@ -862,8 +884,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 4400,
-   "own": 1.6,
-   "own_se": 1.3
+   "own": 1.5,
+   "own_se": 1.1
   },
   {
    "name": "Germie Bernard",
@@ -871,8 +893,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 4400,
-   "own": 1.8,
-   "own_se": 1.4
+   "own": 1.2,
+   "own_se": 0.9
   },
   {
    "name": "J.K. Dobbins",
@@ -889,7 +911,7 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 4400,
-   "own": 0.1,
+   "own": 0.0,
    "own_se": 0.0
   },
   {
@@ -898,8 +920,8 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 4400,
-   "own": 1.2,
-   "own_se": 1.0
+   "own": 1.1,
+   "own_se": 0.8
   },
   {
    "name": "Andy Dalton",
@@ -907,8 +929,8 @@
    "team": "ATL",
    "opp": "WAS",
    "sal": 4300,
-   "own": 0.8,
-   "own_se": 0.6
+   "own": 0.7,
+   "own_se": 0.5
   },
   {
    "name": "DJ Giddens",
@@ -925,8 +947,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 4300,
-   "own": 10.0,
-   "own_se": 10.3
+   "own": 8.2,
+   "own_se": 8.2
   },
   {
    "name": "Malachi Fields",
@@ -934,8 +956,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 4300,
-   "own": 2.7,
-   "own_se": 2.3
+   "own": 1.9,
+   "own_se": 1.5
   },
   {
    "name": "MarShawn Lloyd",
@@ -970,8 +992,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 4200,
-   "own": 0.5,
-   "own_se": 0.3
+   "own": 0.3,
+   "own_se": 0.2
   },
   {
    "name": "Sean Tucker",
@@ -979,8 +1001,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 4200,
-   "own": 12.9,
-   "own_se": 13.5
+   "own": 16.4,
+   "own_se": 17.6
   },
   {
    "name": "Tank Dell",
@@ -988,9 +1010,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 4200,
-   "own": 1.6,
-   "own_se": 1.2,
-   "status": "Q"
+   "own": 1.5,
+   "own_se": 1.2
   },
   {
    "name": "Ted Hurst III",
@@ -998,8 +1019,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 4200,
-   "own": 4.5,
-   "own_se": 4.1
+   "own": 6.7,
+   "own_se": 6.5
   },
   {
    "name": "Chig Okonkwo",
@@ -1007,8 +1028,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 4100,
-   "own": 10.5,
-   "own_se": 11.6
+   "own": 6.6,
+   "own_se": 6.7
   },
   {
    "name": "Courtland Sutton",
@@ -1025,8 +1046,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 4100,
-   "own": 0.5,
-   "own_se": 0.3
+   "own": 0.4,
+   "own_se": 0.2
   },
   {
    "name": "Jack Bech",
@@ -1034,7 +1055,7 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 4100,
-   "own": 0.9,
+   "own": 0.8,
    "own_se": 0.6
   },
   {
@@ -1043,8 +1064,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 4100,
-   "own": 1.1,
-   "own_se": 0.8
+   "own": 1.4,
+   "own_se": 1.1
   },
   {
    "name": "Adam Prentice",
@@ -1088,8 +1109,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 4000,
-   "own": 0.3,
-   "own_se": 0.2
+   "own": 0.2,
+   "own_se": 0.1
   },
   {
    "name": "Chris Brooks",
@@ -1097,7 +1118,7 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 4000,
-   "own": 0.4,
+   "own": 0.3,
    "own_se": 0.2
   },
   {
@@ -1106,9 +1127,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 4000,
-   "own": 5.1,
-   "own_se": 4.8,
-   "status": "Q"
+   "own": 2.9,
+   "own_se": 2.5
   },
   {
    "name": "Connor Heyward",
@@ -1188,8 +1208,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 4000,
-   "own": 0.1,
-   "own_se": 0.0
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Julius Chestnut",
@@ -1233,8 +1253,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 4000,
-   "own": 1.7,
-   "own_se": 1.4
+   "own": 1.6,
+   "own_se": 1.2
   },
   {
    "name": "Nick Singleton",
@@ -1253,6 +1273,15 @@
    "sal": 4000,
    "own": 0.0,
    "own_se": 0.0
+  },
+  {
+   "name": "Quinn Ewers",
+   "pos": "QB",
+   "team": "JAX",
+   "opp": "HOU",
+   "sal": 4000,
+   "own": 0.5,
+   "own_se": 0.4
   },
   {
    "name": "Rasheen Ali",
@@ -1288,7 +1317,7 @@
    "opp": "DAL",
    "sal": 4000,
    "own": 0.1,
-   "own_se": 0.0
+   "own_se": 0.1
   },
   {
    "name": "Tahj Brooks",
@@ -1323,8 +1352,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 4000,
-   "own": 9.7,
-   "own_se": 10.5
+   "own": 9.9,
+   "own_se": 10.7
   },
   {
    "name": "Brenton Strange",
@@ -1332,8 +1361,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 3900,
-   "own": 1.7,
-   "own_se": 1.5
+   "own": 0.6,
+   "own_se": 0.5
   },
   {
    "name": "Chris Bell",
@@ -1342,7 +1371,7 @@
    "opp": "GB",
    "sal": 3900,
    "own": 0.9,
-   "own_se": 0.7
+   "own_se": 0.6
   },
   {
    "name": "Jalen McMillan",
@@ -1351,7 +1380,7 @@
    "opp": "NO",
    "sal": 3900,
    "own": 0.4,
-   "own_se": 0.2
+   "own_se": 0.3
   },
   {
    "name": "Michael Pittman Jr.",
@@ -1359,7 +1388,7 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 3900,
-   "own": 0.4,
+   "own": 0.3,
    "own_se": 0.2
   },
   {
@@ -1369,8 +1398,7 @@
    "opp": "WAS",
    "sal": 3800,
    "own": 3.6,
-   "own_se": 3.4,
-   "status": "Q"
+   "own_se": 3.3
   },
   {
    "name": "Laquon Treadwell",
@@ -1378,8 +1406,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 3800,
-   "own": 2.9,
-   "own_se": 2.5
+   "own": 3.9,
+   "own_se": 3.5
   },
   {
    "name": "Ryan Flournoy",
@@ -1387,8 +1415,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 3800,
-   "own": 3.0,
-   "own_se": 2.5
+   "own": 2.8,
+   "own_se": 2.3
   },
   {
    "name": "Treylon Burks",
@@ -1396,8 +1424,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 3800,
-   "own": 1.1,
-   "own_se": 0.9
+   "own": 0.8,
+   "own_se": 0.6
   },
   {
    "name": "Brian Thomas Jr.",
@@ -1405,8 +1433,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 3700,
-   "own": 0.3,
-   "own_se": 0.2
+   "own": 0.1,
+   "own_se": 0.1
   },
   {
    "name": "Ja'Kobi Lane",
@@ -1414,8 +1442,17 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 3700,
-   "own": 0.7,
-   "own_se": 0.5
+   "own": 0.5,
+   "own_se": 0.3
+  },
+  {
+   "name": "Kayshon Boutte",
+   "pos": "WR",
+   "team": "HOU",
+   "opp": "JAX",
+   "sal": 3700,
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Packers",
@@ -1423,8 +1460,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 3700,
-   "own": 13.6,
-   "own_se": 15.3
+   "own": 12.6,
+   "own_se": 13.9
   },
   {
    "name": "Pat Freiermuth",
@@ -1432,8 +1469,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 3700,
-   "own": 2.9,
-   "own_se": 2.6
+   "own": 3.2,
+   "own_se": 3.0
   },
   {
    "name": "Tommy Tremble",
@@ -1441,8 +1478,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 3700,
-   "own": 7.0,
-   "own_se": 7.3
+   "own": 10.6,
+   "own_se": 11.6
   },
   {
    "name": "Andrei Iosivas",
@@ -1450,8 +1487,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 3600,
-   "own": 0.7,
-   "own_se": 0.5
+   "own": 0.6,
+   "own_se": 0.4
   },
   {
    "name": "Greg Dulcich",
@@ -1459,8 +1496,8 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 3600,
-   "own": 2.5,
-   "own_se": 2.2
+   "own": 2.4,
+   "own_se": 2.1
   },
   {
    "name": "Jerry Jeudy",
@@ -1478,7 +1515,7 @@
    "opp": "PIT",
    "sal": 3600,
    "own": 1.2,
-   "own_se": 1.0
+   "own_se": 0.9
   },
   {
    "name": "Savion Williams",
@@ -1495,8 +1532,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 3500,
-   "own": 1.9,
-   "own_se": 1.5
+   "own": 2.2,
+   "own_se": 1.8
   },
   {
    "name": "Broncos",
@@ -1504,8 +1541,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 3500,
-   "own": 4.3,
-   "own_se": 4.1
+   "own": 4.2,
+   "own_se": 3.9
   },
   {
    "name": "Cade Otton",
@@ -1513,8 +1550,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 3500,
-   "own": 10.3,
-   "own_se": 11.3
+   "own": 9.7,
+   "own_se": 10.5
   },
   {
    "name": "Colby Parkinson",
@@ -1522,8 +1559,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 3500,
-   "own": 4.9,
-   "own_se": 4.8
+   "own": 5.4,
+   "own_se": 5.3
   },
   {
    "name": "Jahan Dotson",
@@ -1540,8 +1577,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 3500,
-   "own": 1.2,
-   "own_se": 0.9
+   "own": 1.1,
+   "own_se": 0.8
   },
   {
    "name": "Xavier Restrepo",
@@ -1549,8 +1586,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 3500,
-   "own": 4.2,
-   "own_se": 3.8
+   "own": 4.6,
+   "own_se": 4.1
   },
   {
    "name": "Buccaneers",
@@ -1558,8 +1595,8 @@
    "team": "TB",
    "opp": "NO",
    "sal": 3400,
-   "own": 6.6,
-   "own_se": 6.6
+   "own": 5.5,
+   "own_se": 5.3
   },
   {
    "name": "Calvin Ridley",
@@ -1571,23 +1608,13 @@
    "own_se": 0.9
   },
   {
-   "name": "Darren Waller",
-   "pos": "TE",
-   "team": "CAR",
-   "opp": "CIN",
-   "sal": 3400,
-   "own": 2.3,
-   "own_se": 2.0,
-   "status": "Q"
-  },
-  {
    "name": "Jalen Nailor",
    "pos": "WR",
    "team": "LV",
    "opp": "DEN",
    "sal": 3400,
-   "own": 0.5,
-   "own_se": 0.3
+   "own": 0.3,
+   "own_se": 0.2
   },
   {
    "name": "Juwan Johnson",
@@ -1595,8 +1622,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 3400,
-   "own": 1.7,
-   "own_se": 1.4
+   "own": 1.6,
+   "own_se": 1.3
   },
   {
    "name": "Kevin Coleman Jr.",
@@ -1604,8 +1631,17 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 3400,
-   "own": 0.4,
+   "own": 0.3,
    "own_se": 0.2
+  },
+  {
+   "name": "Rashod Bateman",
+   "pos": "WR",
+   "team": "BAL",
+   "opp": "PIT",
+   "sal": 3400,
+   "own": 0.9,
+   "own_se": 0.6
   },
   {
    "name": "Roman Wilson",
@@ -1631,8 +1667,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 3300,
-   "own": 0.6,
-   "own_se": 0.4
+   "own": 0.7,
+   "own_se": 0.5
   },
   {
    "name": "Deion Burks",
@@ -1644,13 +1680,22 @@
    "own_se": 0.2
   },
   {
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "team": "DAL",
+   "opp": "LAR",
+   "sal": 3300,
+   "own": 1.1,
+   "own_se": 0.8
+  },
+  {
    "name": "Mike Gesicki",
    "pos": "TE",
    "team": "CIN",
    "opp": "CAR",
    "sal": 3300,
-   "own": 5.2,
-   "own_se": 5.1
+   "own": 5.4,
+   "own_se": 5.4
   },
   {
    "name": "Rams",
@@ -1658,7 +1703,7 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 3300,
-   "own": 0.8,
+   "own": 0.9,
    "own_se": 0.6
   },
   {
@@ -1667,8 +1712,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 3300,
-   "own": 1.2,
-   "own_se": 0.9
+   "own": 1.1,
+   "own_se": 0.8
   },
   {
    "name": "Tutu Atwell",
@@ -1676,8 +1721,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 3300,
-   "own": 2.3,
-   "own_se": 1.9
+   "own": 1.9,
+   "own_se": 1.5
   },
   {
    "name": "Commanders",
@@ -1685,8 +1730,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 3200,
-   "own": 8.6,
-   "own_se": 9.0
+   "own": 8.0,
+   "own_se": 8.2
   },
   {
    "name": "Dalton Schultz",
@@ -1694,8 +1739,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 3200,
-   "own": 3.1,
-   "own_se": 2.8
+   "own": 2.0,
+   "own_se": 1.7
   },
   {
    "name": "Darnell Washington",
@@ -1703,8 +1748,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 3200,
-   "own": 0.6,
-   "own_se": 0.5
+   "own": 0.8,
+   "own_se": 0.6
   },
   {
    "name": "Devontez Walker",
@@ -1740,7 +1785,7 @@
    "opp": "HOU",
    "sal": 3200,
    "own": 0.1,
-   "own_se": 0.1
+   "own_se": 0.0
   },
   {
    "name": "Troy Franklin",
@@ -1757,8 +1802,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 3100,
-   "own": 0.6,
-   "own_se": 0.4
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Colbie Young",
@@ -1767,7 +1812,16 @@
    "opp": "CAR",
    "sal": 3100,
    "own": 0.5,
-   "own_se": 0.4
+   "own_se": 0.3
+  },
+  {
+   "name": "Dyami Brown",
+   "pos": "WR",
+   "team": "WAS",
+   "opp": "ATL",
+   "sal": 3100,
+   "own": 0.1,
+   "own_se": 0.0
   },
   {
    "name": "Gunnar Helm",
@@ -1775,8 +1829,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 3100,
-   "own": 6.1,
-   "own_se": 6.2
+   "own": 5.8,
+   "own_se": 5.8
   },
   {
    "name": "Jets",
@@ -1784,8 +1838,17 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 3100,
-   "own": 8.4,
-   "own_se": 8.8
+   "own": 7.9,
+   "own_se": 8.1
+  },
+  {
+   "name": "KaVontae Turpin",
+   "pos": "WR",
+   "team": "DAL",
+   "opp": "LAR",
+   "sal": 3100,
+   "own": 0.6,
+   "own_se": 0.4
   },
   {
    "name": "Michael Mayer",
@@ -1793,8 +1856,8 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 3100,
-   "own": 3.8,
-   "own_se": 3.6
+   "own": 4.2,
+   "own_se": 4.0
   },
   {
    "name": "Quez Watkins",
@@ -1802,14 +1865,23 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 3100,
-   "own": 0.7,
-   "own_se": 0.5
+   "own": 0.6,
+   "own_se": 0.4
   },
   {
-   "name": "Austin Trammell",
+   "name": "Barion Brown",
    "pos": "WR",
-   "team": "JAX",
-   "opp": "HOU",
+   "team": "NO",
+   "opp": "TB",
+   "sal": 3000,
+   "own": 0.0,
+   "own_se": 0.0
+  },
+  {
+   "name": "Beaux Collins",
+   "pos": "WR",
+   "team": "ATL",
+   "opp": "WAS",
    "sal": 3000,
    "own": 0.0,
    "own_se": 0.0
@@ -1838,7 +1910,7 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 3000,
-   "own": 0.0,
+   "own": 0.1,
    "own_se": 0.0
   },
   {
@@ -1847,8 +1919,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 3000,
-   "own": 0.6,
-   "own_se": 0.4
+   "own": 0.8,
+   "own_se": 0.6
   },
   {
    "name": "CJ Williams",
@@ -1964,8 +2036,8 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 3000,
-   "own": 2.1,
-   "own_se": 1.8
+   "own": 2.0,
+   "own_se": 1.7
   },
   {
    "name": "Jalen Reagor",
@@ -1986,22 +2058,22 @@
    "own_se": 0.0
   },
   {
-   "name": "Jared Wayne",
-   "pos": "WR",
-   "team": "MIA",
-   "opp": "GB",
-   "sal": 3000,
-   "own": 0.0,
-   "own_se": 0.0
-  },
-  {
    "name": "John Metchie III",
    "pos": "WR",
    "team": "CAR",
    "opp": "CIN",
    "sal": 3000,
    "own": 0.1,
-   "own_se": 0.1
+   "own_se": 0.0
+  },
+  {
+   "name": "Jonathan Mingo",
+   "pos": "WR",
+   "team": "DAL",
+   "opp": "LAR",
+   "sal": 3000,
+   "own": 0.0,
+   "own_se": 0.0
   },
   {
    "name": "Kaden Wetjen",
@@ -2072,8 +2144,8 @@
    "team": "NYJ",
    "opp": "ARI",
    "sal": 3000,
-   "own": 2.9,
-   "own_se": 2.6
+   "own": 3.0,
+   "own_se": 2.7
   },
   {
    "name": "Max Hurleman",
@@ -2121,12 +2193,21 @@
    "own_se": 0.0
   },
   {
+   "name": "Skyy Moore",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "MIA",
+   "sal": 3000,
+   "own": 0.0,
+   "own_se": 0.0
+  },
+  {
    "name": "Tez Johnson",
    "pos": "WR",
    "team": "TB",
    "opp": "NO",
    "sal": 3000,
-   "own": 0.4,
+   "own": 0.5,
    "own_se": 0.3
   },
   {
@@ -2153,8 +2234,8 @@
    "team": "WAS",
    "opp": "ATL",
    "sal": 3000,
-   "own": 0.2,
-   "own_se": 0.1
+   "own": 0.1,
+   "own_se": 0.0
   },
   {
    "name": "Xavier Gipson",
@@ -2171,8 +2252,8 @@
    "team": "LAR",
    "opp": "DAL",
    "sal": 3000,
-   "own": 1.0,
-   "own_se": 0.7
+   "own": 1.1,
+   "own_se": 0.8
   },
   {
    "name": "Zachariah Branch",
@@ -2180,8 +2261,8 @@
    "team": "ATL",
    "opp": "WAS",
    "sal": 3000,
-   "own": 0.3,
-   "own_se": 0.2
+   "own": 0.2,
+   "own_se": 0.1
   },
   {
    "name": "Bengals",
@@ -2189,8 +2270,8 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 2900,
-   "own": 0.8,
-   "own_se": 0.6
+   "own": 0.7,
+   "own_se": 0.5
   },
   {
    "name": "Giants",
@@ -2198,8 +2279,8 @@
    "team": "NYG",
    "opp": "CLE",
    "sal": 2900,
-   "own": 6.4,
-   "own_se": 6.4
+   "own": 5.8,
+   "own_se": 5.7
   },
   {
    "name": "Mark Redman",
@@ -2216,8 +2297,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 2900,
-   "own": 0.4,
-   "own_se": 0.3
+   "own": 0.1,
+   "own_se": 0.0
   },
   {
    "name": "Brevyn Spann-Ford",
@@ -2225,8 +2306,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 2800,
-   "own": 1.4,
-   "own_se": 1.2
+   "own": 1.1,
+   "own_se": 0.8
   },
   {
    "name": "Jonnu Smith",
@@ -2234,8 +2315,8 @@
    "team": "GB",
    "opp": "MIA",
    "sal": 2800,
-   "own": 0.3,
-   "own_se": 0.2
+   "own": 0.5,
+   "own_se": 0.3
   },
   {
    "name": "Kenyon Sadiq",
@@ -2252,8 +2333,8 @@
    "team": "PIT",
    "opp": "BAL",
    "sal": 2800,
-   "own": 7.6,
-   "own_se": 7.8
+   "own": 7.1,
+   "own_se": 7.2
   },
   {
    "name": "Titans",
@@ -2261,8 +2342,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 2800,
-   "own": 1.3,
-   "own_se": 1.0
+   "own": 1.1,
+   "own_se": 0.9
   },
   {
    "name": "Browns",
@@ -2270,8 +2351,8 @@
    "team": "CLE",
    "opp": "NYG",
    "sal": 2700,
-   "own": 3.8,
-   "own_se": 3.5
+   "own": 3.5,
+   "own_se": 3.2
   },
   {
    "name": "Evan Engram",
@@ -2279,8 +2360,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 2700,
-   "own": 2.9,
-   "own_se": 2.7
+   "own": 3.3,
+   "own_se": 3.0
   },
   {
    "name": "Mitchell Evans",
@@ -2288,8 +2369,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 2700,
-   "own": 0.6,
-   "own_se": 0.5
+   "own": 1.6,
+   "own_se": 1.4
   },
   {
    "name": "Nate Boerkircher",
@@ -2297,7 +2378,7 @@
    "team": "JAX",
    "opp": "HOU",
    "sal": 2700,
-   "own": 0.1,
+   "own": 0.0,
    "own_se": 0.0
   },
   {
@@ -2306,8 +2387,8 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 2700,
-   "own": 6.1,
-   "own_se": 6.1
+   "own": 5.6,
+   "own_se": 5.4
   },
   {
    "name": "Adam Trautman",
@@ -2315,8 +2396,8 @@
    "team": "DEN",
    "opp": "LV",
    "sal": 2600,
-   "own": 0.2,
-   "own_se": 0.1
+   "own": 0.3,
+   "own_se": 0.2
   },
   {
    "name": "Ben Sinnott",
@@ -2334,7 +2415,7 @@
    "opp": "PIT",
    "sal": 2600,
    "own": 0.5,
-   "own_se": 0.4
+   "own_se": 0.3
   },
   {
    "name": "Raiders",
@@ -2342,7 +2423,7 @@
    "team": "LV",
    "opp": "DEN",
    "sal": 2600,
-   "own": 1.0,
+   "own": 0.9,
    "own_se": 0.7
   },
   {
@@ -2351,8 +2432,8 @@
    "team": "HOU",
    "opp": "JAX",
    "sal": 2600,
-   "own": 9.7,
-   "own_se": 10.4
+   "own": 15.6,
+   "own_se": 17.8
   },
   {
    "name": "Austin Hooper",
@@ -2414,8 +2495,8 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 2500,
-   "own": 2.8,
-   "own_se": 2.5
+   "own": 2.6,
+   "own_se": 2.3
   },
   {
    "name": "Carsen Ryan",
@@ -2468,8 +2549,8 @@
    "team": "IND",
    "opp": "TEN",
    "sal": 2500,
-   "own": 3.5,
-   "own_se": 3.2
+   "own": 3.4,
+   "own_se": 3.1
   },
   {
    "name": "Dallen Bentley",
@@ -2486,8 +2567,8 @@
    "team": "TEN",
    "opp": "IND",
    "sal": 2500,
-   "own": 0.4,
-   "own_se": 0.3
+   "own": 0.3,
+   "own_se": 0.2
   },
   {
    "name": "Drew Ogletree",
@@ -2496,8 +2577,7 @@
    "opp": "TEN",
    "sal": 2500,
    "own": 0.0,
-   "own_se": 0.0,
-   "status": "Q"
+   "own_se": 0.0
   },
   {
    "name": "Drew Sample",
@@ -2505,7 +2585,7 @@
    "team": "CIN",
    "opp": "CAR",
    "sal": 2500,
-   "own": 0.0,
+   "own": 0.1,
    "own_se": 0.0
   },
   {
@@ -2514,7 +2594,7 @@
    "team": "ARI",
    "opp": "NYJ",
    "sal": 2500,
-   "own": 0.1,
+   "own": 0.2,
    "own_se": 0.1
   },
   {
@@ -2522,6 +2602,15 @@
    "pos": "TE",
    "team": "HOU",
    "opp": "JAX",
+   "sal": 2500,
+   "own": 0.0,
+   "own_se": 0.0
+  },
+  {
+   "name": "Harrison Bryant",
+   "pos": "TE",
+   "team": "IND",
+   "opp": "TEN",
    "sal": 2500,
    "own": 0.0,
    "own_se": 0.0
@@ -2550,8 +2639,8 @@
    "team": "CAR",
    "opp": "CIN",
    "sal": 2500,
-   "own": 0.2,
-   "own_se": 0.1
+   "own": 0.4,
+   "own_se": 0.3
   },
   {
    "name": "Jack Endries",
@@ -2667,8 +2756,8 @@
    "team": "BAL",
    "opp": "PIT",
    "sal": 2500,
-   "own": 0.2,
-   "own_se": 0.2
+   "own": 0.1,
+   "own_se": 0.1
   },
   {
    "name": "Nate Adkins",
@@ -2770,6 +2859,15 @@
    "own_se": 0.0
   },
   {
+   "name": "Will Mallory",
+   "pos": "TE",
+   "team": "IND",
+   "opp": "TEN",
+   "sal": 2500,
+   "own": 0.1,
+   "own_se": 0.0
+  },
+  {
    "name": "Zaire Mitchell-Paden",
    "pos": "TE",
    "team": "CLE",
@@ -2785,7 +2883,7 @@
    "opp": "CIN",
    "sal": 2400,
    "own": 0.5,
-   "own_se": 0.4
+   "own_se": 0.3
   },
   {
    "name": "Falcons",
@@ -2793,8 +2891,8 @@
    "team": "ATL",
    "opp": "WAS",
    "sal": 2300,
-   "own": 4.1,
-   "own_se": 3.8
+   "own": 3.7,
+   "own_se": 3.4
   },
   {
    "name": "Saints",
@@ -2802,8 +2900,8 @@
    "team": "NO",
    "opp": "TB",
    "sal": 2200,
-   "own": 4.4,
-   "own_se": 4.2
+   "own": 5.3,
+   "own_se": 5.2
   },
   {
    "name": "Cowboys",
@@ -2811,8 +2909,8 @@
    "team": "DAL",
    "opp": "LAR",
    "sal": 2100,
-   "own": 1.3,
-   "own_se": 1.0
+   "own": 1.1,
+   "own_se": 0.9
   },
   {
    "name": "Dolphins",
@@ -2820,8 +2918,8 @@
    "team": "MIA",
    "opp": "GB",
    "sal": 2000,
-   "own": 2.2,
-   "own_se": 1.9
+   "own": 2.0,
+   "own_se": 1.7
   }
  ]
 }
